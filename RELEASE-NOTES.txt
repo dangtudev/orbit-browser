@@ -1,12 +1,15 @@
-Orbit 0.9.2 Beta — Windows x64
+Orbit 0.10.0 Beta — Windows x64
 
-Làm lại giao diện quản trị người dùng và gói thuê. Sau khi cấp/gia hạn, hiển thị xác nhận với email, gói và hạn mới; đánh dấu dòng vừa cập nhật. Chọn sẵn gói hiện tại khi máy chủ cung cấp dữ liệu, giải thích cách tính kỳ hạn và giữ cùng mã yêu cầu khi thử lại sau lỗi mạng.
+Đồng bộ Supabase theo khối mã hóa: chỉ tải lên khối thay đổi; cache mã hóa giúp máy khác dùng lại phần đã tải. Cookie, proxy và cấu hình tiếp tục được giữ trong dữ liệu mã hóa.
 
-Các cột gói hiện tại, trạng thái và ngày hết hạn cần bản cập nhật dữ liệu quản trị trên máy chủ; nếu chưa có, giao diện hiển thị rõ chưa có dữ liệu.
+Tự dọn khối/index không còn sử dụng sau ít nhất 24 giờ khi app đồng bộ; bảo vệ bản hiện tại, khóa mã hóa và lượt tải đang chạy. Archive của phiên bản 0.9.2 được giữ để nâng cấp an toàn, chưa dọn tự động.
 
-Đã kiểm thử luồng giao diện và truy vấn dữ liệu bằng tài khoản/dữ liệu giả lập: gia hạn, hết hạn, thử lại, xác nhận và tải lại trang.
+Hạn mức đồng bộ: Free 256 MiB, Mini 2 GiB, Pro 10 GiB; cảnh báo từ 80%. Máy chủ kiểm tra trước khi tải lên và khi chốt bản mới.
 
-Windows 10/11 x64, cần Internet. Fury core đi kèm cho hồ sơ mới. Bộ cài chưa ký số.
+Lưu ý: cập nhật tất cả các máy dùng cùng tài khoản trước khi tiếp tục đồng bộ. Bản cũ không đọc được định dạng mới sau khi tài khoản chuyển đổi.
 
+Đã kiểm thử hai máy giả lập, cookie/file, chỉ gửi phần thay đổi, quota, quyền truy cập, lượt tải đang chạy, cảnh báo UI và khởi động/giữ đăng nhập trên Windows. SQL production đã áp dụng; RPC hạn mức đã kiểm chứng. Chưa kiểm thử roundtrip tệp thật bằng tài khoản khách.
+
+Windows 10/11 x64. Bộ cài chưa ký số.
 Hỗ trợ: https://github.com/dangtudev/orbit-browser/issues
-SHA-256 Orbit-Setup-0.9.2-x64.exe: b16fa6d0f00cce4604e49105fae14fd708c77d7130cc1fc2c434f399db06bd63
+SHA-256 Orbit-Setup-0.10.0-x64.exe: 93f81740921025b70dbc5ae2cdcda0c358d324b33a1b6ba1110225be515c3430
