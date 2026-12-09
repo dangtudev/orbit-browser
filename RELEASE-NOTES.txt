@@ -1,12 +1,8 @@
-Orbit 0.10.1 Beta — Tải nhạc Suno trong Orbit
+Orbit 0.10.2 Beta — Một tài khoản, một phiên thiết bị
 
-- Thêm mục Tải nhạc Suno: dùng ngay tài khoản Orbit đã xác minh email, chưa yêu cầu gói trả phí.
-- Dán link Suno, xử lý MP3 trên máy chủ NovisVinyl và chọn nơi lưu trên Windows. Tối đa 12 phút/bài, dưới 32 MiB; có hủy tải và thông báo máy chủ bận/ngoại tuyến.
-- Máy chủ kiểm tra phiên Orbit khi cấp và sử dụng ticket; không nhận tải ẩn danh hoặc ticket công khai cũ.
-- MP3 không lưu trên Supabase; file tạm trên máy chủ được dọn sau tác vụ.
-
-Máy chủ tải cần đang bật và có Internet. Các chức năng hồ sơ, đồng bộ và cập nhật Orbit hoạt động độc lập.
-Đã kiểm thử API, xác thực, giới hạn, hủy tác vụ, FFmpeg và bản Electron đóng gói. Phiên Orbit thật đã tải qua HTTPS tới hộp thoại lưu Windows.
+Đăng nhập máy mới thay thế phiên máy cũ. Quản trị viên nhận thông báo trong Orbit và có thể khóa/mở khóa tài khoản kèm lý do. Thông báo được lưu trên máy chủ để xem lại khi mở app.
+Máy cũ được kiểm tra định kỳ 15 giây và khi gọi API; phiên lưu sẵn không tự giành lại quyền. API đồng bộ, lưu trữ và tải Suno kiểm tra trạng thái phiên phía máy chủ.
+Tất cả người dùng cần cập nhật bản này khi giới hạn được bật. Có thể tải trực tiếp bộ cài nếu bản cũ không vào được giao diện.
+Nhận diện thiết bị theo bản cài đặt, không thu thập serial phần cứng. Không có thông báo email hay Telegram trong bản này. Không thể ngăn người dùng đọc dữ liệu đã lưu cục bộ khi họ kiểm soát máy.
 Windows 10/11 x64; bộ cài chưa ký số.
-
-SHA-256 Orbit-Setup-0.10.1-x64.exe: c3861631f5bf4d0fb50423810acd7c5c3729ea33e945e16db1b8e73b8d3f1d2c
+SHA-256 Orbit-Setup-0.10.2-x64.exe: a795826405880d05eeee1e8238a63daf8d0b6e2bc15424350dc4af469f203257
